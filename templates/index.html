@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learning Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="hero">
+
+    <div class="hero-content">
+        <h1>🎓 AI Learning Recommender</h1>
+
+        <p>
+            Analyze student performance, detect knowledge gaps,
+            and get personalized AI-powered learning recommendations.
+        </p>
+
+        <div class="buttons">
+            <a href="{{ url_for('login') }}" class="btn">Login</a>
+            <a href="{{ url_for('register') }}" class="btn secondary">Register</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
